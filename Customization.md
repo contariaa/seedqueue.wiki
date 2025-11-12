@@ -120,6 +120,10 @@ This means you have to leave transparent pixels around your lock image if you do
 
 If you want to use multiple lock images (from which SeedQueue will choose at random for each instance), you can add more lock images named `lock-1.png`, `lock-2.png`, ...
 
+> [!WARNING]
+> Lock image names have to be consecutive, i.e. you **must not** omit a lock like this:
+> lock.png, lock-2.png, lock-3.png (lock-1.png missing).
+
 #### Lock weights
 
 You can set weights of lock images in metadata. For example:
