@@ -238,11 +238,11 @@ To add new sounds, you have to:
   }
 }
 ````
-3. Choose the sound you want to add, then add the file name for that sound (name + .ogg) in between the brackets after `"sound"` like so:
+3. Choose the sound you want to add, then add the id for that sound (seedqueue: + <file name>) in between the brackets after `"sound"` like so:
 ````json
   "start_benchmark": {
     "sounds": [
-      "start_benchmark.ogg"
+      "seedqueue:start_benchmark"
     ]
   },
 ````
