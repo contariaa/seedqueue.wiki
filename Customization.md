@@ -238,7 +238,7 @@ To add new sounds, you have to:
   }
 }
 ````
-3. Choose the sound you want to add, then add the id for that sound (seedqueue: + <file name>) in between the brackets after `"sound"` like so:
+3. Choose the sound you want to add, then add the id for that sound (seedqueue: + filename) in between the brackets after `"sound"` like so:
 ````json
   "start_benchmark": {
     "sounds": [
